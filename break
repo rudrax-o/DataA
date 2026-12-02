@@ -1,0 +1,9 @@
+#Break = irrespective of the target it wil break the prg
+
+initial = 0
+target = 10
+while(initial<=target) :
+    print("Hello world")
+    if initial == 4:
+        break
+    initial = initial + 1
