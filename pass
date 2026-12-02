@@ -1,0 +1,4 @@
+#pass = it is a null place holder when it executs nothing will happen
+i = 3
+if i = 5
+pass
